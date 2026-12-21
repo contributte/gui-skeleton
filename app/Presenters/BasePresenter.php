@@ -7,7 +7,7 @@ use Nette\Application\UI\Presenter;
 abstract class BasePresenter extends Presenter
 {
 
-	/** @return array<string> */
+	/** @return non-empty-list<string> */
 	public function formatLayoutTemplateFiles(): array
 	{
 		$files = parent::formatLayoutTemplateFiles();
